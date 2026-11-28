@@ -27,13 +27,24 @@ printf '%s' "$MACOS_PROVISIONING_PROFILE_BASE64" | base64 -D > "$work_dir/profil
 printf '%s' "$MACOS_NOTARY_KEY_BASE64" | base64 -D > "$work_dir/notary-key.p8"
 
 keychain_password=$(openssl rand -hex 32)
+security list-keychains -d user > "$work_dir/keychains"
 security create-keychain -p "$keychain_password" "$keychain"
+keychains=("$keychain")
+while IFS='"' read -r _ existing_keychain _; do
+  keychains+=("$existing_keychain")
+done < "$work_dir/keychains"
+security list-keychains -d user -s "${keychains[@]}"
 security set-keychain-settings -lut 7200 "$keychain"
 security unlock-keychain -p "$keychain_password" "$keychain"
 security import "$work_dir/certificate.p12" -k "$keychain" -P "$MACOS_CERTIFICATE_PASSWORD" -T /usr/bin/codesign
 security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$keychain_password" "$keychain"
 identity=$(security find-identity -v -p codesigning "$keychain" | awk '/Developer ID Application:/ { print $2; exit }')
 : "${identity:?No valid Developer ID Application identity was imported}"
+
+# Check that codesign can use the private key before starting the Xcode build.
+sign=(codesign --force --sign "$identity" --timestamp)
+xcrun clang -x c -o "$work_dir/signing-check" - <<<'int main(void) { return 0; }'
+"${sign[@]}" "$work_dir/signing-check"
 
 cat > "$work_dir/unsigned.xcconfig" <<'EOF'
 CODE_SIGNING_ALLOWED = NO
@@ -58,7 +69,6 @@ cp macos/Runner/Release.entitlements "$entitlements"
 /usr/libexec/PlistBuddy -c 'Delete :com.apple.developer.applesignin' -c 'Delete :keychain-access-groups' \
   -c "Add :com.apple.application-identifier string $app_id" -c "Add :com.apple.developer.team-identifier string $team_id" "$entitlements"
 
-sign=(codesign --force --sign "$identity" --keychain "$keychain" --timestamp)
 while IFS= read -r -d '' component; do
   "${sign[@]}" --options runtime "$component"
 done < <(find "$app/Contents/Frameworks" -depth \( -type d -name '*.framework' -o -type f -name '*.dylib' \) -print0)
