@@ -1,5 +1,18 @@
 # 📰 Open Authenticator changelog
 
+## v2.1.3
+Released on November 28, 2026.
+
+* **FEAT**: Now automatically uploading release artifacts into Github releases. ([#97291c5](https://github.com/openauthenticator-app/openauthenticator/commit/97291c5))
+* **FIX**: Detected snaps to monitor network connectivity through the desktop portal. ([#2ff2eff](https://github.com/openauthenticator-app/openauthenticator/commit/2ff2eff))
+* **FIX**: Fixed AppArmor denying access to GNOME Keyring due to missing `password-manager-service` interface. ([#b6cfbf7](https://github.com/openauthenticator-app/openauthenticator/commit/b6cfbf7))
+* **FIX**: Fixed a bug with the logo picker dialog. ([#a8632a7](https://github.com/openauthenticator-app/openauthenticator/commit/a8632a7))
+* **FIX**: Fixed some problems with toasts and dialogs. ([#d18d454](https://github.com/openauthenticator-app/openauthenticator/commit/d18d454))
+* **FIX**: Kept unavailable or forbidden NetworkManager errors out of crash reports. ([#2361498](https://github.com/openauthenticator-app/openauthenticator/commit/2361498))
+* **FIX**: Used the desktop portal to monitor network connectivity. ([#51600f4](https://github.com/openauthenticator-app/openauthenticator/commit/51600f4))
+* **FIX**: Various fixes in the `release` workflow. ([#b14e9c5](https://github.com/openauthenticator-app/openauthenticator/commit/b14e9c5))
+* **CHORE**: Updated Darwin projects. ([#e1bb30e](https://github.com/openauthenticator-app/openauthenticator/commit/e1bb30e))
+
 ## v2.1.2
 Released on November 25, 2026.
 
