@@ -167,6 +167,58 @@ static void method_call_cb(FlMethodChannel* channel, FlMethodCall* method_call, 
     }
 }
 
+// Returns whether the default icon theme can actually load "image-missing" at
+// the sizes used by the window decorations. GTK 3 falls back on this icon
+// whenever another one fails to load, and aborts if it cannot load it either.
+static gboolean can_load_fallback_icon(gint scale) {
+    GtkIconTheme* icon_theme = gtk_icon_theme_get_default();
+    const gint sizes[] = {16, 24};
+    for (gint size : sizes) {
+        for (gint current_scale = 1; current_scale <= MAX(scale, 2); current_scale++) {
+            g_autoptr(GError) error = nullptr;
+            g_autoptr(GdkPixbuf) pixbuf = gtk_icon_theme_load_icon_for_scale(
+                icon_theme,
+                "image-missing",
+                size,
+                current_scale,
+                static_cast<GtkIconLookupFlags>(GTK_ICON_LOOKUP_USE_BUILTIN | GTK_ICON_LOOKUP_GENERIC_FALLBACK),
+                &error
+            );
+            if (pixbuf == nullptr) {
+                return FALSE;
+            }
+        }
+    }
+    return TRUE;
+}
+
+// Some icon themes cannot be fully loaded from a sandbox (e.g. a user copy of
+// Papirus with absolute symbolic links to /usr/share, which is not the host one
+// inside a Flatpak). In that case, falls back on an icon theme that works for
+// this process only, rather than letting GTK abort.
+static void ensure_usable_icon_theme(GtkWindow* window) {
+    gint scale = gtk_widget_get_scale_factor(GTK_WIDGET(window));
+    if (can_load_fallback_icon(scale)) {
+        return;
+    }
+
+    GtkSettings* settings = gtk_settings_get_default();
+    g_autofree gchar* current_theme = nullptr;
+    g_object_get(settings, "gtk-icon-theme-name", &current_theme, nullptr);
+
+    // Adwaita is not part of every runtime, but hicolor always is and lets GTK
+    // use its builtin "image-missing" icon.
+    const gchar* fallback_themes[] = {"Adwaita", "hicolor"};
+    for (const gchar* fallback_theme : fallback_themes) {
+        g_object_set(settings, "gtk-icon-theme-name", fallback_theme, nullptr);
+        if (can_load_fallback_icon(scale)) {
+            g_warning("Icon theme \"%s\" cannot be loaded, falling back on \"%s\".", current_theme, fallback_theme);
+            return;
+        }
+    }
+    g_warning("Icon theme \"%s\" cannot be loaded, and no fallback icon theme works.", current_theme);
+}
+
 // Implements GApplication::activate.
 static void my_application_activate(GApplication* application) {
     MyApplication* self = MY_APPLICATION(application);
@@ -179,6 +231,7 @@ static void my_application_activate(GApplication* application) {
 
     GtkWindow* window =
             GTK_WINDOW(gtk_application_window_new(GTK_APPLICATION(application)));
+    ensure_usable_icon_theme(window);
 
     // Use a header bar when running in GNOME as this is the common style used
     // by applications and is the setup most users will be using (e.g. Ubuntu
