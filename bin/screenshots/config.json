@@ -179,6 +179,11 @@
         "en": {
           "title": "Open **Authenticator**",
           "subtitle": "A *free*, *cross-platform* and *open-source* OTP app.",
+          "formats": {
+            "macos": {
+              "subtitle": "A *cross-platform* & *open-source* OTP app."
+            }
+          },
           "phone": {
             "title": "Open\n**Authenticator**",
             "subtitle": "A *free*, *cross-platform*\nand *open-source*\nOTP app."
@@ -190,6 +195,11 @@
         "fr": {
           "title": "Open **Authenticator**",
           "subtitle": "Une application OTP *gratuite*,\n*multiplateforme* et *open source*.",
+          "formats": {
+            "macos": {
+              "subtitle": "Une application OTP\n*multiplateforme* & *open source*."
+            }
+          },
           "phone": {
             "title": "Open\n**Authenticator**",
             "subtitle": "Une application OTP\n*gratuite*, *multiplateforme*\net *open source*."
@@ -198,6 +208,11 @@
         "de": {
           "title": "Open **Authenticator**",
           "subtitle": "Eine *kostenlose*, *plattformübergreifende*\nund *Open-Source*-OTP-App.",
+          "formats": {
+            "macos": {
+              "subtitle": "Eine *plattformübergreifende*\n& *quelloffene* OTP-App."
+            }
+          },
           "phone": {
             "title": "Open\n**Authenticator**",
             "subtitle": "Eine *kostenlose*,\n*plattformübergreifende*\nund *Open-Source*-OTP-App."
@@ -209,6 +224,11 @@
         "it": {
           "title": "Open **Authenticator**",
           "subtitle": "Un'app OTP *gratuita*, *multipiattaforma* e *open source*.",
+          "formats": {
+            "macos": {
+              "subtitle": "Un'app OTP *multipiattaforma* & *open source*."
+            }
+          },
           "phone": {
             "title": "Open\n**Authenticator**",
             "subtitle": "Un'app OTP *gratuita*,\n*multipiattaforma*\ne *open source*."
@@ -220,6 +240,11 @@
         "pt": {
           "title": "Open **Authenticator**",
           "subtitle": "Um aplicativo OTP *gratuito*,\n*multiplataforma* e de *código aberto*.",
+          "formats": {
+            "macos": {
+              "subtitle": "Um aplicativo OTP\n*multiplataforma* & de *código aberto*."
+            }
+          },
           "phone": {
             "title": "Open\n**Authenticator**",
             "subtitle": "Um aplicativo OTP\n*gratuito*, *multiplataforma*\ne de *código aberto*."
@@ -228,6 +253,11 @@
         "es": {
           "title": "Open **Authenticator**",
           "subtitle": "Una aplicación OTP *gratuita*,\n*multiplataforma* y de *código abierto*.",
+          "formats": {
+            "macos": {
+              "subtitle": "Una aplicación OTP\n*multiplataforma* & de *código abierto*."
+            }
+          },
           "phone": {
             "title": "Open\n**Authenticator**",
             "subtitle": "Una aplicación OTP *gratuita*,\n*multiplataforma*\ny de *código abierto*."

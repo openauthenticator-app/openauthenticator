@@ -72,7 +72,12 @@ class Campaign {
           final Layout layout = Layout.values.byName(scene['layout'] as String);
           final captions = scene['captions'] as Map<String, dynamic>;
           final translation = (captions[language] ?? captions['*']) as Map<String, dynamic>?;
-          final caption = <String, dynamic>{...?translation, ...?translation?[shape] as Map<String, dynamic>?};
+          final formatCaptions = translation?['formats'] as Map<String, dynamic>?;
+          final caption = <String, dynamic>{
+            ...?translation,
+            ...?translation?[shape] as Map<String, dynamic>?,
+            ...?formatCaptions?[id] as Map<String, dynamic>?,
+          };
           if (caption['title'] is! String || caption['subtitle'] is! String) {
             throw FormatException('Missing title or subtitle for $sceneId/$language.');
           }

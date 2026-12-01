@@ -67,7 +67,9 @@ Edit [config.json](config.json) or copy it and pass its path with `--config`.
   and punctuation.
 - Captions wrap to fit. Use `\n` in a JSON string for an intentional line break. A translation can
   override either field inside `phone` (width/height below 0.6), `portrait` (other tall canvases) or
-  `landscape` (square and wide canvases).
+  `landscape` (square and wide canvases). For store-specific wording, `formats.<format ID>` inside
+  the same translation takes precedence over those fields. The `01-brand` scene uses
+  `formats.macos.subtitle` for the Mac App Store tagline.
 - The radial gradient fades from `glow` to `background`. Each layout places the light behind its
   subject. Override `glowCenter` with `[x, y]` and `glowRadius` with the horizontal and vertical
   radii at half intensity, all in fractions of the canvas dimensions. The center may lie outside the
