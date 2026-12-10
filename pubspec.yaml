@@ -15,7 +15,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  material_ui: ^1.11.1
+  material_ui: ^1.13.0
   clock: ^1.1.3
   args: ^2.7.0
   meta: ^1.19.0
@@ -25,14 +25,14 @@ dependencies:
   jovial_svg: ^1.1.31
   jovial_misc: ^0.10.0
   mobile_scanner: ^7.5.0
-  html: ^0.15.7
+  html: ^0.15.8
   path_provider: ^2.1.6
   shared_preferences: ^2.5.6
   shared_preferences_linux: any
   shared_preferences_windows: any
-  uuid: ^4.6.0
+  uuid: ^4.7.0
   equatable: ^3.0.0
-  drift: ^2.35.4
+  drift: ^2.36.0
   drift_flutter: ^0.3.1
   path: ^1.9.1
   local_auth: ^3.0.2
@@ -45,29 +45,28 @@ dependencies:
   qr_flutter: ^4.1.0
   intl: ^0.20.3
   url_launcher: ^6.3.3
-  purchases_flutter: ^12.0.0
-  purchases_ui_flutter: ^12.0.0
+  purchases_flutter: ^12.2.0
+  purchases_ui_flutter: ^12.2.0
   purchases_dart:
     git:
       url: https://github.com/openauthenticator-app/purchases-dart.git
-  window_manager: ^0.7.1
-  slang: ^4.19.2
+  window_manager: ^0.7.2
+  slang: ^4.19.3
   slang_flutter: ^4.19.0
   rate_my_app: ^2.4.2
   app_links: ^7.2.2
   hashlib: ^2.4.4
-  convertlib: ^3.6.1
+  convertlib: ^3.8.0
   cipherlib: ^0.7.2
   scrollable_positioned_list: ^0.3.8
   share_plus: ^13.3.1
   wakelock_plus: ^1.8.2
-  file_picker: ^13.4.1
+  file_picker: ^13.6.1
   connectivity_plus: ^7.3.2
   connectivity_plus_linux_portal: ^0.0.4
   dbus: ^0.8.1
-  sentry_flutter: ^10.7.0
-  forui: ^0.28.0
-  forui_assets: ^0.25.0
+  sentry_flutter: ^10.8.0
+  forui: ^0.28.1
   custom_refresh_indicator: ^4.1.0
   # TODO: Remove Firebase dependencies once migration is finished.
   firebase_core: ^5.2.0
@@ -79,7 +78,7 @@ dev_dependencies:
   path_provider_platform_interface: ^2.1.3
   flutter_lints: ^6.0.0
   build_runner: ^2.17.1
-  drift_dev: ^2.35.3
+  drift_dev: ^2.36.0
   msix: ^3.18.0
   riverpod_lint: ^3.2.0
   release: ^0.2.0
