@@ -1,0 +1,8 @@
+{
+  "title": "Witaj ponownie!",
+  "message": "Aplikacja została zaktualizowana. Przenieś swoje wpisy TOTP, aby nadal z nich korzystać. Jeśli korzystasz z zalogowanego konta, ono również zostanie przeniesione.",
+  "button": {
+    "migrate": "Przenieś dane",
+    "dontMigrate": "Pomiń przenoszenie"
+  }
+}

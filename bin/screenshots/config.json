@@ -262,6 +262,38 @@
             "title": "Open\n**Authenticator**",
             "subtitle": "Una aplicación OTP *gratuita*,\n*multiplataforma*\ny de *código abierto*."
           }
+        },
+        "pl": {
+          "title": "Open **Authenticator**",
+          "subtitle": "*Bezpłatna* aplikacja OTP z *otwartym kodem* na *wiele platform*.",
+          "formats": {
+            "macos": {
+              "subtitle": "Aplikacja OTP z *otwartym kodem* na *wiele platform*."
+            }
+          },
+          "phone": {
+            "title": "Open\n**Authenticator**",
+            "subtitle": "*Bezpłatna* aplikacja OTP\nz *otwartym kodem*\nna *wiele platform*."
+          },
+          "portrait": {
+            "subtitle": "*Bezpłatna* aplikacja OTP\nz *otwartym kodem*\nna *wiele platform*."
+          }
+        },
+        "ru": {
+          "title": "Open **Authenticator**",
+          "subtitle": "*Бесплатное* приложение для OTP с *открытым кодом* для *разных платформ*.",
+          "formats": {
+            "macos": {
+              "subtitle": "Приложение для OTP с *открытым кодом* для *разных платформ*."
+            }
+          },
+          "phone": {
+            "title": "Open\n**Authenticator**",
+            "subtitle": "*Бесплатное* приложение для OTP\nс *открытым кодом*\nдля *разных платформ*."
+          },
+          "portrait": {
+            "subtitle": "*Бесплатное* приложение для OTP\nс *открытым кодом*\nдля *разных платформ*."
+          }
         }
       }
     },
@@ -317,6 +349,14 @@
             "title": "*Proteja* sus cuentas\nen línea.",
             "subtitle": "Active la 2FA y añada\ntodas sus cuentas."
           }
+        },
+        "pl": {
+          "title": "*Chroń* swoje konta.",
+          "subtitle": "Włącz 2FA i dodaj swoje konta."
+        },
+        "ru": {
+          "title": "*Защитите* свои аккаунты.",
+          "subtitle": "Включите 2FA и добавьте свои аккаунты."
         }
       }
     },
@@ -369,6 +409,14 @@
             "title": "Configuración\n*rápida* y *sencilla*.",
             "subtitle": "Con un código QR\no manualmente."
           }
+        },
+        "pl": {
+          "title": "Konfiguracja w *kilka chwil*.",
+          "subtitle": "Zeskanuj kod QR lub wpisz dane ręcznie."
+        },
+        "ru": {
+          "title": "Настройка *за минуту*.",
+          "subtitle": "Отсканируйте QR-код или введите данные вручную."
         }
       }
     },
@@ -417,6 +465,14 @@
             "title": "Disponible en\n*todas partes*.",
             "subtitle": "Sincronice sus códigos TOTP\nen todos sus dispositivos."
           }
+        },
+        "pl": {
+          "title": "Kody zawsze *pod ręką*.",
+          "subtitle": "Synchronizuj kody TOTP między urządzeniami."
+        },
+        "ru": {
+          "title": "Коды *всегда под рукой*.",
+          "subtitle": "Синхронизируйте коды TOTP между устройствами."
         }
       }
     },
@@ -446,6 +502,14 @@
         "es": {
           "title": "Disponible *ya*.",
           "subtitle": "En teléfonos, equipos de escritorio y tabletas."
+        },
+        "pl": {
+          "title": "Już *dostępna*.",
+          "subtitle": "Na telefony, komputery i tablety."
+        },
+        "ru": {
+          "title": "Уже *доступно*.",
+          "subtitle": "На телефонах, компьютерах и планшетах."
         }
       }
     },
@@ -475,6 +539,14 @@
         "es": {
           "title": "Descargue **Open Authenticator** *ya*.",
           "subtitle": "¿A qué espera?"
+        },
+        "pl": {
+          "title": "Pobierz **Open Authenticator** *już dziś*.",
+          "subtitle": "Na co czekasz?"
+        },
+        "ru": {
+          "title": "Скачайте **Open Authenticator** *сегодня*.",
+          "subtitle": "Начните прямо сейчас."
         }
       },
       "style": {

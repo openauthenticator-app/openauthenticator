@@ -1,0 +1,73 @@
+{
+  "emailDialog": {
+    "title": "Adres e-mail",
+    "message": "Podaj adres e-mail. Wyślemy na niego link do logowania."
+  },
+  "logIn": {
+    "waitingLoginMessage": "Zaloguj się w otwartym oknie. Pozostaw aplikację otwartą.",
+    "successNeedConfirmation": "Wkrótce otrzymasz e-mail z potwierdzeniem. Otwórz link na tym urządzeniu, aby się zalogować.",
+    "success": "Zalogowano."
+  },
+  "link": {
+    "linkSuccess": "Dodano metodę logowania.",
+    "unlinkSuccess": "Odłączono metodę logowania.",
+    "unlinkConfirmationDialog": {
+      "title": "Odłącz metodę logowania",
+      "message": "Czy odłączyć tę metodę logowania od konta?"
+    }
+  },
+  "deleteConfirmationDialog": {
+    "title": "Usuń konto",
+    "message": "Czy na pewno chcesz usunąć konto? Ze względów bezpieczeństwa poprosimy Cię o ponowne zalogowanie."
+  },
+  "authenticationProvider(map)": {
+    "email": {
+      "name": "E-mail",
+      "description": "Otrzymasz e-mailem link do logowania. Nie potrzebujesz hasła."
+    },
+    "google": {
+      "name": "Google",
+      "description": "Zaloguj się na swoje konto Google."
+    },
+    "apple": {
+      "name": "Apple",
+      "description": "Zaloguj się na swoje konto Apple."
+    },
+    "microsoft": {
+      "name": "Microsoft",
+      "description": "Zaloguj się przy użyciu swojego konta Microsoft."
+    },
+    "twitter": {
+      "name": "X",
+      "description": "Zaloguj się na swoje konto X."
+    },
+    "github": {
+      "name": "GitHub",
+      "description": "Zaloguj się za pomocą konta GitHub."
+    }
+  },
+  "signInDialog": {
+    "title": "Zaloguj się",
+    "email": {
+      "title": "Zaloguj się przez e-mail",
+      "hint": "Wpisz adres e-mail",
+      "description": {
+        "signIn": "Podaj adres e-mail, a od razu wyślemy link do logowania. Hasło nie jest potrzebne.",
+        "waitingForConfirmation": "Wkrótce otrzymasz e-mail z potwierdzeniem. Otwórz link z wiadomości na tym urządzeniu, aby dokończyć logowanie.",
+        "alreadySignedIn": "Logowanie przez e-mail jest już aktywne.",
+        "cannotUse": "Nie udało się zalogować przez e-mail. Wybierz inną metodę."
+      },
+      "button": "Wyślij link"
+    },
+    "separator": "Lub:"
+  },
+  "invalidSessionDialog": {
+    "title": "Sesja jest nieważna",
+    "message": "Sesja wygasła lub jest nieważna. Zaloguj się ponownie, aby zsynchronizować kody TOTP.",
+    "button": {
+      "logIn": "Zaloguj się",
+      "logOut": "Wyloguj się"
+    }
+  },
+  "providerPickerDialogTitle": "Wybierz metodę logowania"
+}

@@ -1,0 +1,38 @@
+{
+  "subscribeSuccess": {
+    "immediate": "Twój plan wspierający jest już aktywny. Dziękujemy za wsparcie!",
+    "delayed": "Zakup się powiódł. Aktywacja może potrwać kilka minut lub wymagać ponownego uruchomienia aplikacji."
+  },
+  "fallbackPaywall": {
+    "title(rich)": "Plan ${title(wspierający)}",
+    "features": [
+      "Synchronizuj dowolną liczbę kodów TOTP.",
+      "Wspieraj otwarte oprogramowanie.",
+      "Pomóż nam rozwijać aplikację."
+    ],
+    "packageType": {
+      "choose": "Wybierz okres rozliczeniowy:",
+      "empty": "Obecnie nie ma dostępnych opcji subskrypcji planu wspierającego.",
+      "name(map)": {
+        "annual": "Roczny",
+        "monthly": "Miesięczny"
+      },
+      "interval(map)": {
+        "annual": "rok",
+        "monthly": "miesiąc"
+      },
+      "price(rich)": "$price / $interval",
+      "subtitle(map)": {
+        "annual": "Opłata raz w roku.",
+        "monthly": "Opłata raz w miesiącu."
+      }
+    },
+    "button": {
+      "subscribed": "Subskrypcja aktywna",
+      "privacyPolicy": "Polityka prywatności",
+      "termsOfService": "Warunki korzystania z usługi",
+      "restorePurchases": "Przywróć zakupy"
+    },
+    "restorePurchasesSuccess": "Przywrócono zakupy."
+  }
+}

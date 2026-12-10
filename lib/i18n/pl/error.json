@@ -1,0 +1,110 @@
+{
+  "noError": "Gotowe.",
+  "widget": {
+    "title": "Błąd",
+    "stackTrace": {
+      "show": "Pokaż ślad stosu",
+      "hide": "Ukryj ślad stosu"
+    },
+    "button": {
+      "report": "Zgłoś błąd",
+      "retry": "Spróbuj ponownie"
+    }
+  },
+  "validation": {
+    "number": "Należy wprowadzić prawidłowy numer",
+    "empty": "To pole jest wymagane",
+    "email": "Nieprawidłowy adres e-mail",
+    "secret": "Nieprawidłowy klucz tajny",
+    "totpDigits": "Podaj liczbę cyfr od 6 do 15",
+    "masterPassword": "Wprowadzono nieprawidłowe hasło",
+    "confirmation": "Hasła się nie zgadzają",
+    "url": "Wprowadzono nieprawidłowy URL"
+  },
+  "generic": {
+    "noException": "Coś poszło nie tak.",
+    "withException": "Wystąpił błąd (wyjątek: $exception).",
+    "tryAgain": "Spróbuj ponownie później."
+  },
+  "backup": {
+    "fileDoesNotExist": "Plik kopii zapasowej nie istnieje: $path.",
+    "invalidPassword": "Wprowadzono nieprawidłowe hasło.",
+    "invalidContent": "Nieprawidłowa zawartość kopii zapasowej.",
+    "crypto": "Wystąpił błąd kryptograficzny."
+  },
+  "secureStorage": {
+    "writeFailed": "Nie udało się zapisać danych w bezpiecznym magazynie urządzenia ($message). Sprawdź, czy magazyn jest dostępny i odblokowany, i spróbuj ponownie."
+  },
+  "appUnlock": {
+    "generic": "Nie udało się odblokować aplikacji. Spróbuj ponownie.",
+    "localAuthenticationDeviceNotSupported": "To urządzenie nie obsługuje uwierzytelniania lokalnego, więc nie można odblokować aplikacji. Wyłącz tę metodę blokady przyciskiem poniżej.",
+    "noPasswordVerificationMethodAvailable": "Nie można odblokować aplikacji hasłem, ponieważ naruszona została integralność danych. Aby kontynuować, zmień hasło główne.\nKody TOTP nadal trzeba będzie odszyfrować ręcznie."
+  },
+  "backend": {
+    "invalidJsonResponse": "Nieprawidłowa odpowiedź z $route (HTTP $statusCode): $body.",
+    "expiredCode": "Kod weryfikacyjny wygasł. Zaloguj się ponownie.",
+    "invalidUri": "Serwer zwrócił nieprawidłowy identyfikator URI. Skontaktuj się z nami.",
+    "noEmailToConfirm": "Brak adresu e-mail do potwierdzenia.",
+    "invalidSession": "Twoja sesja jest nieprawidłowa. Spróbuj zalogować się ponownie.",
+    "noSession": "Aby kontynuować, musisz być zalogowany.",
+    "emailAlreadySent": "Wiadomość e-mail została już wysłana na ten adres. Sprawdź swoją skrzynkę odbiorczą lub odczekaj kilka minut przed ponowną próbą.",
+    "noCancelCode": "Serwer nie zwrócił kodu anulowania. Spróbuj ponownie później.",
+    "expiredSession": "Twoja bieżąca sesja wygasła. Spróbuj zalogować się ponownie.",
+    "invalidPayload": "Przesłane dane są nieprawidłowe. Spróbuj ponownie później.",
+    "invalidToken": "Twój token jest nieprawidłowy. Spróbuj zalogować się ponownie.",
+    "invalidVerificationCode": "Twój kod weryfikacyjny jest nieprawidłowy.",
+    "invalidAppVersion": "Ta wersja aplikacji nie jest obsługiwana. Zaktualizuj aplikację do najnowszej wersji.",
+    "invalidBackendUrl": "Wprowadzono nieprawidłowy backend URL.",
+    "providerUserAlreadyExists": "Ta metoda logowania jest już powiązana z innym kontem. Nie można jej dodać do Twojego konta."
+  },
+  "scan": {
+    "noUri": "Nie udało się odczytać kodu QR. Sprawdź, czy to prawidłowy kod QR dla TOTP.",
+    "accessDenied": "Brak dostępu do aparatu ($exception).",
+    "controllerUninitialized": "Niezainicjowany kontroler (kod: $exception).",
+    "unsupported": "Skanowanie nie jest obsługiwane na tym urządzeniu (kod: $exception)."
+  },
+  "storageMigration": {
+    "anotherDeletedTotpPolicyShouldBeUsed": "Wybierz inny sposób postępowania z usuniętymi kodami TOTP.",
+    "currentStoragePasswordMismatch": "Nieprawidłowe hasło główne.",
+    "remoteStoragePasswordMismatch": "Kody TOTP na serwerze zaszyfrowano innym hasłem głównym. Ustaw na tym urządzeniu takie samo hasło jak na pozostałych urządzeniach i spróbuj ponownie.",
+    "generic": "Wystąpił błąd podczas migracji danych. Spróbuj ponownie później."
+  },
+  "revenueCat": {
+    "noClient": "Brak dostępnego klienta RevenueCat.",
+    "cannotRestorePurchases": "Ten klient RevenueCat nie może przywrócić zakupów."
+  },
+  "totp": {
+    "create": "Nie udało się utworzyć wpisu TOTP.",
+    "decrypt": "Nie udało się odszyfrować wpisu TOTP. Sprawdź hasło.",
+    "undecryptable": "Liczba wpisów TOTP, których nie można odszyfrować obecnym hasłem głównym: $count. Wybierz je na liście i odszyfruj za pomocą pierwotnego hasła lub usuń, a następnie spróbuj ponownie.",
+    "changeCryptoStore": {
+      "noCryptoStore": "Nie udało się otworzyć magazynu kluczy. Zamknij aplikację i otwórz ją ponownie.",
+      "generic": "Nie udało się zaszyfrować wpisu TOTP przy użyciu bieżącego magazynu kluczy."
+    }
+  },
+  "pushOperationErrorKind": {
+    "invalidUuid": "Nieprawidłowy identyfikator operacji.",
+    "invalidTotp": "Nieprawidłowe dane TOTP.",
+    "invalidUpdateTimestamp": "Nieprawidłowa data aktualizacji.",
+    "deletedTotp": "Ten wpis TOTP został już usunięty.",
+    "invalidDeleteTimestamp": "Nieprawidłowa data usunięcia.",
+    "maxOperationsCountExceeded": "Zbyt wiele oczekujących zmian.",
+    "tooManyTotps": "Osiągnięto limit wpisów TOTP.",
+    "genericError": "Synchronizacja nie powiodła się."
+  },
+  "passwordMismatch": "Nowe hasło magazynu kluczy jest nieprawidłowe.",
+  "migrator": {
+    "message": "Wystąpił błąd podczas migracji danych. Spróbuj ponownie.",
+    "noFirebaseUser": "Brak dostępnego użytkownika Firebase. Spróbuj ponownie później lub skontaktuj się z nami.",
+    "idToken": "Nie można uzyskać tokenu identyfikacyjnego. Spróbuj ponownie później.",
+    "httpError": "Migracja nie powiodła się. Błąd HTTP $statusCode: $body.",
+    "migrationCancelled": "Migracja anulowana.",
+    "firebaseUserNotFound": "Nie można znaleźć użytkownika Firebase. Skontaktuj się z nami.",
+    "invalidIdToken": "Nieprawidłowy token identyfikacyjny. Skontaktuj się z nami.",
+    "invalidUserId": "Nieprawidłowy identyfikator użytkownika. Skontaktuj się z nami.",
+    "userAlreadyMigrated": "To konto zostało już przeniesione. Zaloguj się przy użyciu dotychczasowych danych.",
+    "noSupportedAuthenticationProvider": "Nie znaleziono obsługiwanej metody logowania. Skontaktuj się z nami.",
+    "userWithProviderIdAlreadyExists": "Z tym identyfikatorem dostawcy jest już powiązane inne konto. Nie można przenieść konta przy użyciu obecnych danych logowania. Skontaktuj się z nami.",
+    "userCreationFailed": "Wystąpił błąd podczas tworzenia konta. Skontaktuj się z nami."
+  }
+}

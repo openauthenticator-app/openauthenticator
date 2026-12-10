@@ -1,0 +1,197 @@
+{
+  "title": "Ustawienia",
+  "application": {
+    "title": "Zastosowanie",
+    "contributorPlan": {
+      "title": "Plan wspierający",
+      "subtitle": {
+        "loading": "Sprawdzanie stanu subskrypcji…",
+        "active": "Twój plan wspierający jest aktywny. Dziękujemy!",
+        "inactive": "Nie masz aktywnego planu wspierającego."
+      },
+      "subscriptionDialog": {
+        "title": "Twój plan wspierający",
+        "message": "Twój plan wspierający jest aktywny. Dzięki subskrypcji pomagasz rozwijać tę aplikację z otwartym kodem źródłowym. Dziękujemy!",
+        "manageSubscription": {
+          "button": "Zarządzaj subskrypcją",
+          "error": "Nie udało się otworzyć strony zarządzania subskrypcją. Jeśli zakup był na innym urządzeniu, spróbuj otworzyć ją właśnie tam."
+        }
+      }
+    },
+    "cacheTotpPictures": {
+      "title": "Przechowuj ikony kont na urządzeniu",
+      "subtitle": "Zapisuj ikony kont TOTP w pamięci urządzenia, aby były zawsze dostępne."
+    },
+    "displayCopyIconButton": {
+      "title": "Wyświetl przycisk kopiowania",
+      "subtitle": "Pokazuj przycisk kopiowania obok każdego kodu TOTP. Gdy opcja jest wyłączona, dotknij kodu, aby skopiować go do schowka."
+    },
+    "displaySearchIconButton": {
+      "title": "Wyświetl przycisk wyszukiwania",
+      "subtitle": "Pokazuj przycisk wyszukiwania na pasku menu. Gdy opcja jest wyłączona, pole wyszukiwania znajduje się nad listą kodów TOTP."
+    },
+    "theme": {
+      "title": "Motyw",
+      "subtitle": "Wybierz motyw i jasność interfejsu.",
+      "themePickerDialog": {
+        "title": "Motyw",
+        "theme": {
+          "name(map)": {
+            "system": "Systemowy",
+            "light": "Jasny",
+            "dark": "Ciemny"
+          },
+          "description(map)": {
+            "system": "Postępuj zgodnie z motywem systemu.",
+            "light": "Użyj jasnego motywu.",
+            "dark": "Użyj ciemnego motywu."
+          }
+        }
+      }
+    }
+  },
+  "security": {
+    "title": "Bezpieczeństwo",
+    "enableLocalAuth": {
+      "title": "Włącz uwierzytelnianie na urządzeniu",
+      "subtitle": "Przy każdym otwarciu aplikacji trzeba będzie potwierdzić tożsamość."
+    },
+    "saveDerivedKey": {
+      "title": "Zapisz klucz szyfrowania",
+      "subtitle": "Zapisz klucz używany do szyfrowania i odszyfrowywania danych, aby nie wpisywać hasła głównego przy każdym otwarciu aplikacji."
+    },
+    "changeMasterPassword": {
+      "title": "Zmień hasło główne",
+      "subtitle": {
+        "text": "Hasło główne możesz zmienić w każdej chwili.",
+        "sync": "Nowe hasło trzeba będzie wpisać na wszystkich urządzeniach, na których Open Authenticator synchronizuje dane."
+      }
+    }
+  },
+  "synchronization": {
+    "title": "Synchronizacja",
+    "accountLink": {
+      "title": "Dodaj inne metody logowania",
+      "subtitle": {
+        "text": "Powiąż konto z innymi dostawcami, aby móc logować się również za ich pośrednictwem.",
+        "linkedProviders(rich)": "\nPowiązane metody logowania: $providers."
+      }
+    },
+    "accountLogin": {
+      "logIn": {
+        "title": "Zaloguj się",
+        "subtitle": "Zaloguj się, aby synchronizować kody TOTP między urządzeniami."
+      },
+      "logOut": {
+        "title": "Wyloguj się",
+        "subtitle(rich)": "Wyloguj się, aby zatrzymać synchronizację kodów TOTP na tym urządzeniu.\nBieżące konto: $user."
+      }
+    },
+    "confirmEmail": {
+      "title": "Potwierdź swój adres e-mail",
+      "subtitle(rich)": "Wysłaliśmy wiadomość z potwierdzeniem na adres $email.\nOtwórz link z wiadomości, aby zakończyć logowanie, lub wybierz tę opcję i wpisz kod ręcznie."
+    },
+    "synchronizeTotps": {
+      "title": "Synchronizuj kody TOTP",
+      "subtitle": {
+        "description": "Synchronizuj kody TOTP między wszystkimi urządzeniami powiązanymi z kontem.",
+        "totpLimit": {
+          "limit(rich)": "Limit synchronizacji: $limit. Obecna liczba wpisów TOTP: $count.",
+          "notEnabled": "Aby włączyć tę opcję, wybierz plan wspierający lub usuń część wpisów TOTP.",
+          "enabled": "Plan wspierający pozwala synchronizować więcej kodów."
+        }
+      }
+    }
+  },
+  "backups": {
+    "title": "Kopie zapasowe",
+    "backupNow": {
+      "title": "Utwórz kopię teraz",
+      "subtitle": "Utwórz kopię zapasową swoich wpisów TOTP.",
+      "passwordDialog": {
+        "title": "Hasło zapasowe",
+        "message": "Ustaw hasło do kopii zapasowej."
+      }
+    },
+    "manageBackups": {
+      "title": "Zarządzaj kopiami zapasowymi",
+      "subtitle": {
+        "zero": "Nie masz jeszcze żadnych kopii zapasowych.",
+        "one(rich)": "Liczba zapisanych kopii: $backups.",
+        "more(rich)": "Liczba zapisanych kopii: $backups."
+      },
+      "backupsDialogTitle": "Zarządzaj kopiami zapasowymi",
+      "restoreBackupPasswordDialog": {
+        "title": "Hasło zapasowe",
+        "message": "Wpisz hasło do kopii zapasowej."
+      },
+      "deleteBackupConfirmationDialog": {
+        "title": "Usuń kopię zapasową",
+        "message": "Czy chcesz usunąć tę kopię zapasową?"
+      },
+      "shareBackupDialog": {
+        "subject": "Eksportuj kopię zapasową",
+        "text": "Udostępnij kopię zapasową."
+      },
+      "importBackupDialogTitle": "Zaimportuj kopię zapasową",
+      "exportBackupDialogTitle": "Eksportuj kopię zapasową",
+      "button": {
+        "import": "Zaimportuj kopię zapasową",
+        "restore": "Przywróć",
+        "share": "Udostępnij",
+        "export": "Eksportuj",
+        "delete": "Usuń"
+      }
+    }
+  },
+  "about": {
+    "title": "O",
+    "translate": {
+      "title": "Pomóż przetłumaczyć aplikację",
+      "subtitle": "Otwórz stronę tłumaczeń $appName. Jeśli znasz inny język, możesz pomóc udostępnić aplikację kolejnym osobom."
+    },
+    "github": {
+      "title": "Zgłoś błąd lub zaproponuj nową funkcję",
+      "subtitle": "Na stronie projektu w serwisie GitHub możesz zgłosić problem lub zaproponować nową funkcję."
+    },
+    "aboutApp": {
+      "title": "$appName",
+      "subtitle(rich)": "$appName v$appVersion. Autor: $appAuthor.",
+      "dialogLegalese": "$appName to aplikacja z otwartym kodem źródłowym. Autor: $appAuthor."
+    }
+  },
+  "dangerZone": {
+    "title": "Strefa niebezpieczna",
+    "changeBackendUrl": {
+      "title": "Zmień adres serwera",
+      "subtitle": "Zmień adres URL serwera synchronizacji.",
+      "inputDialog": {
+        "title": "Adres serwera",
+        "message": "Wpisz adres URL serwera. Domyślny adres: $defaultBackendUrl."
+      }
+    },
+    "deleteAccount": {
+      "title": "Usuń swoje konto",
+      "subtitle": "Usuń swoje konto i wszystkie zsynchronizowane dane."
+    },
+    "clearData": {
+      "title": "Wyczyść wszystko",
+      "subtitle": "Wyczyść wszystko zapisane przez aplikację na swoim urządzeniu.",
+      "confirmationDialog": {
+        "title": "Wyczyść dane aplikacji",
+        "message": "Czy trwale usunąć dane aplikacji z tego urządzenia? Zsynchronizowane wpisy TOTP pozostaną na serwerze."
+      },
+      "backupDeleteConfirmationDialog": {
+        "title": "Usuń kopie zapasowe",
+        "message": "Czy chcesz także usunąć swoje kopie zapasowe?"
+      },
+      "doneDialog": {
+        "title": "Dane usunięte",
+        "message": {
+          "appWillClose": "Dane zostały usunięte. Aplikacja zamknie się, aby zakończyć operację. Możesz otworzyć ją ponownie w dowolnym momencie.",
+          "closeAppManually": "Dane zostały usunięte. Uruchom aplikację ponownie, aby zakończyć operację."
+        }
+      }
+    }
+  }
+}

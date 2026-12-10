@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Authentication required"
+msgstr "Требуется аутентификация"
+
+msgid "Authenticate to access the app."
+msgstr "Подтвердите свою личность, чтобы открыть приложение."
+
+msgid "Authenticate to continue."
+msgstr "Подтвердите свою личность, чтобы продолжить."
+
+msgid "Authenticate to enable local authentication."
+msgstr "Подтвердите свою личность, чтобы включить проверку при входе на этом устройстве."
+
+msgid "Authenticate to disable local authentication."
+msgstr "Подтвердите свою личность, чтобы отключить проверку при входе на этом устройстве."

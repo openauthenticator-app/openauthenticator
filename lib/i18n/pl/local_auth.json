@@ -1,0 +1,7 @@
+{
+  "android": {
+    "signInTitle": "Wymagane uwierzytelnienie",
+    "signInHint": "Potwierdź tożsamość"
+  },
+  "fallbackMessage": "Nie udało się sprawdzić uwierzytelniania na tym urządzeniu. Wpisz poniżej hasło główne, aby kontynuować i wyłączyć uwierzytelnianie lokalne."
+}

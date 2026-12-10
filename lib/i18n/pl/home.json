@@ -1,0 +1,18 @@
+{
+  "empty": "Nie masz jeszcze kodów TOTP.\nDodaj pierwszy kod.",
+  "addDialog": {
+    "title": "Dodaj kod TOTP",
+    "qrCode": {
+      "title": "Zeskanuj kod QR",
+      "subtitle": "Zeskanuj kod QR, aby dodać konto TOTP do aplikacji."
+    },
+    "manually": {
+      "title": "Dodaj ręcznie",
+      "subtitle": "Wpisz klucz tajny, etykietę i nazwę wystawcy kodu TOTP."
+    }
+  },
+  "noCryptoStore": {
+    "message": "Nie udało się otworzyć magazynu kluczy. Szyfrowanie i odszyfrowywanie są niedostępne. Uruchom aplikację ponownie lub ustaw nowe hasło główne przyciskiem poniżej.",
+    "resetButton": "Zresetuj hasło główne"
+  }
+}

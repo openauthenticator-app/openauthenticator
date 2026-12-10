@@ -1,0 +1,23 @@
+{
+  "updateAvailable": "Dostępna aktualizacja ($version)",
+  "openDownloads": "Otwórz pliki do pobrania",
+  "refreshUserInfo": "Odśwież informacje o użytkowniku",
+  "disableTotpSync": "Najpierw wyłącz synchronizację kodów TOTP.",
+  "urlCopiedToClipboard": "URL skopiowane do schowka !",
+  "waitingDialogDefaultMessage": "Proszę czekać...",
+  "masterPasswordDialog": {
+    "title": "Hasło główne",
+    "message": "Wpisz hasło główne, aby kontynuować."
+  },
+  "backupCheckbox": {
+    "checkbox": "Utwórz kopię zapasową",
+    "input": {
+      "text": "Hasło zapasowe",
+      "hint": "Wprowadź hasło zapasowe"
+    }
+  },
+  "toast": {
+    "success": "Sukces",
+    "error": "Błąd"
+  }
+}

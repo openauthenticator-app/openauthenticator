@@ -1,0 +1,20 @@
+{
+  "title": "Osiągnięto limit wpisów TOTP",
+  "message": {
+    "error": "Osiągnięto limit synchronizowanych wpisów TOTP. Obecnie nie możemy wyświetlić opcji zwiększenia limitu. Spróbuj później lub skontaktuj się z nami.",
+    "notSubscribed": {
+      "auto": "Liczba wpisów TOTP przekracza limit synchronizacji ($count). Aby kontynuować, wybierz plan wspierający lub przechowuj wpisy tylko na urządzeniu, bez synchronizacji.",
+      "manual": "Limit synchronizowanych wpisów TOTP wynosi $count. Aby dodać kolejny wpis, wybierz plan wspierający lub przechowuj wpisy tylko na urządzeniu, bez synchronizacji."
+    },
+    "alreadySubscribed": {
+      "auto": "Liczba wpisów TOTP przekracza limit synchronizacji ($count). Przechowuj je lokalnie, bez synchronizacji, lub uruchom własny serwer, aby znieść limit.",
+      "manual": "Limit synchronizowanych wpisów TOTP wynosi $count. Aby dodać kolejny wpis, przejdź na zapis lokalny bez synchronizacji. Możesz też uruchomić własny serwer, aby znieść limit."
+    }
+  },
+  "actions": {
+    "subscribe": "Subskrybuj",
+    "stopSynchronization": "Zatrzymaj synchronizację",
+    "selfHost": "Uruchom własny serwer",
+    "cancel": "Anuluj"
+  }
+}

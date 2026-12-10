@@ -11,6 +11,10 @@ class _TotpDecryptDialog extends StatelessWidget {
     this.decryptedTotps = const [],
   });
 
+  // These messages distinguish one decrypted entry from several. Languages such as
+  // Russian can use the singular grammatical form for 21, 31, and other counts.
+  int get _messageCount => decryptedTotps.length > 1 ? 2 : 1;
+
   @override
   Widget build(BuildContext context) => AppDialog(
     title: Text(translations.totp.totpKeyDialog.title),
@@ -25,7 +29,7 @@ class _TotpDecryptDialog extends StatelessWidget {
       Padding(
         padding: const EdgeInsets.only(bottom: kSpace),
         child: Text(
-          translations.totp.totpKeyDialog.message(n: decryptedTotps.length),
+          translations.totp.totpKeyDialog.message(n: _messageCount),
         ),
       ),
       if (decryptedTotps.length > 1)
@@ -38,7 +42,7 @@ class _TotpDecryptDialog extends StatelessWidget {
       ClickableTile(
         prefix: const Icon(FLucideIcons.keyRound),
         onPress: () => Navigator.pop(context, TotpDecryptDialogResult.changeTotpKey),
-        title: Text(translations.totp.totpKeyDialog.choices.changeTotpKey.title(n: decryptedTotps.length)),
+        title: Text(translations.totp.totpKeyDialog.choices.changeTotpKey.title(n: _messageCount)),
         subtitle: Text(translations.totp.totpKeyDialog.choices.changeTotpKey.subtitle),
       ),
       ClickableTile(

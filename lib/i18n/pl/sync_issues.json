@@ -1,0 +1,14 @@
+{
+  "title": "Problemy z synchronizacją",
+  "operations": {
+    "empty": "Wszystko jest w porządku.",
+    "title": "Błąd $errorCode",
+    "expandable": {
+      "permanent": "Ten błąd jest trwały. Próba wykonania operacji nie zostanie ponowiona.",
+      "date": "Data:",
+      "code": "Kod:",
+      "details": "Szczegóły:",
+      "deleteButton": "Usuń"
+    }
+  }
+}

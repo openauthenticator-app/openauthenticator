@@ -1,0 +1,17 @@
+{
+  "widget": "Aplikacja $app jest zablokowana.",
+  "authenticationRequired": "Wymagane uwierzytelnienie",
+  "localAuthentication(map)": {
+    "openApp": "Potwierdź swoją tożsamość, aby otworzyć aplikację.",
+    "sensibleAction": "Potwierdź swoją tożsamość, aby kontynuować.",
+    "enable": "Potwierdź swoją tożsamość, aby włączyć uwierzytelnianie na tym urządzeniu.",
+    "disable": "Potwierdź swoją tożsamość, aby wyłączyć uwierzytelnianie na tym urządzeniu."
+  },
+  "masterPasswordDialogMessage": "Wpisz hasło główne, aby odblokować aplikację.",
+  "button": {
+    "disable": "Wyłącz",
+    "changeMasterPassword": "Zmień hasło główne",
+    "unlock": "Odblokuj",
+    "cancel": "Anuluj"
+  }
+}

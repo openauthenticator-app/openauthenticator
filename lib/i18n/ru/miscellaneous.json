@@ -1,0 +1,23 @@
+{
+  "updateAvailable": "Доступно обновление ($version)",
+  "openDownloads": "Открыть загрузки",
+  "refreshUserInfo": "Обновить информацию о пользователе",
+  "disableTotpSync": "Сначала отключите синхронизацию кодов TOTP.",
+  "urlCopiedToClipboard": "URL скопировано в буфер обмена!",
+  "waitingDialogDefaultMessage": "Пожалуйста, подождите...",
+  "masterPasswordDialog": {
+    "title": "Мастер-пароль",
+    "message": "Введите мастер-пароль, чтобы продолжить."
+  },
+  "backupCheckbox": {
+    "checkbox": "Создать резервную копию",
+    "input": {
+      "text": "Резервный пароль",
+      "hint": "Введите резервный пароль"
+    }
+  },
+  "toast": {
+    "success": "Успех",
+    "error": "Ошибка"
+  }
+}

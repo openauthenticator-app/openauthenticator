@@ -1,0 +1,22 @@
+{
+  "confirmActionPickerDialog": {
+    "title": "Co chcesz zrobić?",
+    "confirm": {
+      "title": "Potwierdź swoje konto",
+      "subtitle": "Wklej kod z wiadomości e-mail, aby potwierdzić konto."
+    },
+    "cancelConfirmation": {
+      "title": "Anuluj potwierdzenie konta",
+      "subtitle": "Przerwij potwierdzanie konta.",
+      "validationDialog": {
+        "title": "Potwierdzenie",
+        "message": "Czy na pewno chcesz kontynuować?"
+      }
+    }
+  },
+  "success": "Potwierdzono adres e-mail.",
+  "codeDialog": {
+    "title": "Kod potwierdzający",
+    "message": "Otwórz link na tym urządzeniu lub wklej poniżej kod z wiadomości, aby potwierdzić adres e-mail."
+  }
+}

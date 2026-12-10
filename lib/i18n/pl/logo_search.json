@@ -1,0 +1,9 @@
+{
+  "dialogTitle": "Wybierz logo",
+  "keywords": {
+    "text": "Słowa kluczowe",
+    "hint": "Microsoft.com"
+  },
+  "credits": "Wyniki wyszukiwania: $sources",
+  "noLogoFound": "Nie znaleziono logo. Spróbuj innych słów kluczowych."
+}

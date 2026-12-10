@@ -1,0 +1,21 @@
+{
+  "confirmDialog": {
+    "title": "Potwierdzenie",
+    "message": {
+      "enable": "Włączyć synchronizację kodów TOTP? Będą dostępne na wszystkich zsynchronizowanych urządzeniach.",
+      "disable": "Zatrzymać synchronizację kodów TOTP? Zmiany wprowadzone na tym urządzeniu nie pojawią się na pozostałych."
+    }
+  },
+  "deletedTotpPolicyPickerDialog": {
+    "title": "Przenieś wpisy TOTP",
+    "message": "Niektóre wpisy TOTP usunięto z tego urządzenia, ale nadal są na serwerze. Co z nimi zrobić?",
+    "delete": {
+      "title": "Usuń",
+      "subtitle": "Usuń wpisy TOTP, których dotyczy konflikt. Tej operacji nie można cofnąć."
+    },
+    "restore": {
+      "title": "Zachowaj",
+      "subtitle": "Cofnij usunięcie i zachowaj wszystkie wpisy TOTP."
+    }
+  }
+}

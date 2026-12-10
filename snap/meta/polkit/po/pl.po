@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Language: pl\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Authentication required"
+msgstr "Wymagane uwierzytelnienie"
+
+msgid "Authenticate to access the app."
+msgstr "Potwierdź swoją tożsamość, aby otworzyć aplikację."
+
+msgid "Authenticate to continue."
+msgstr "Potwierdź swoją tożsamość, aby kontynuować."
+
+msgid "Authenticate to enable local authentication."
+msgstr "Potwierdź swoją tożsamość, aby włączyć uwierzytelnianie na tym urządzeniu."
+
+msgid "Authenticate to disable local authentication."
+msgstr "Potwierdź swoją tożsamość, aby wyłączyć uwierzytelnianie na tym urządzeniu."

@@ -1,0 +1,4 @@
+"NSAppleMusicUsageDescription" = "Zezwól na dostęp do biblioteki multimediów, aby wybrać kopię zapasową.";
+"NSCameraUsageDescription" = "Zezwól na dostęp do aparatu, aby zeskanować kod QR.";
+"NSMicrophoneUsageDescription" = "Zezwól na dostęp do mikrofonu podczas skanowania kodu QR.";
+"NSPhotoLibraryUsageDescription" = "Zezwól na dostęp do biblioteki zdjęć, aby wybrać kopię zapasową.";

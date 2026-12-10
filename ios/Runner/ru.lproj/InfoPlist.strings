@@ -1,0 +1,4 @@
+"NSAppleMusicUsageDescription" = "Разрешите доступ к медиатеке, чтобы выбрать резервную копию.";
+"NSCameraUsageDescription" = "Разрешите доступ к камере, чтобы отсканировать QR-код.";
+"NSMicrophoneUsageDescription" = "Разрешите доступ к микрофону при сканировании QR-кода.";
+"NSPhotoLibraryUsageDescription" = "Разрешите доступ к фото, чтобы выбрать резервную копию.";

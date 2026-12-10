@@ -1,0 +1,86 @@
+{
+  "actions": {
+    "decrypt": "Odszyfruj",
+    "mobileDialog": {
+      "title": "Działania dla wpisu TOTP",
+      "edit": {
+        "title": "Edytuj wpis TOTP",
+        "subtitle": "Zmień ustawienia wpisu TOTP lub wyświetl kod QR."
+      },
+      "delete": {
+        "title": "Usuń wpis TOTP",
+        "subtitle": "Usuń ten wpis TOTP z urządzenia."
+      }
+    },
+    "desktopButtons": {
+      "edit": "Edytuj",
+      "delete": "Usuń"
+    },
+    "copyConfirmation": "Skopiowano do schowka.",
+    "editConfirmationDialog": {
+      "title": "Edytuj ten wpis TOTP",
+      "message": "Ten wpis TOTP zaszyfrowano innym kluczem. Może się tak zdarzyć po zmianie hasła głównego na innym urządzeniu. Po edycji wpis zostanie zaszyfrowany obecnym kluczem. Kontynuować?"
+    },
+    "deleteConfirmationDialog": {
+      "title": "Usuń ten wpis TOTP",
+      "message": "Czy na pewno usunąć ten wpis TOTP?"
+    }
+  },
+  "decryptDialog": {
+    "title": "Odszyfruj wpis TOTP",
+    "message": "Ten wpis TOTP zaszyfrowano innym hasłem głównym. Wpisz to hasło poniżej, aby go odszyfrować."
+  },
+  "totpKeyDialog": {
+    "title": "Odszyfrowano",
+    "message": {
+      "one": "Zmienić hasło główne czy zaszyfrować ten wpis TOTP obecnym kluczem?",
+      "other": "Odszyfrowano ten wpis TOTP oraz inne wpisy zabezpieczone tym samym hasłem. Co chcesz teraz zrobić?"
+    },
+    "choices": {
+      "changeAllDecryptedTotpsKey": {
+        "title": "Zaszyfruj wpisy TOTP obecnym kluczem",
+        "subtitle": "Zaszyfruj ponownie ten wpis i pozostałe odszyfrowane wpisy swoim obecnym kluczem."
+      },
+      "changeTotpKey": {
+        "title": {
+          "one": "Zaszyfruj ten wpis TOTP obecnym kluczem",
+          "other": "Zaszyfruj obecnym kluczem tylko ten wpis"
+        },
+        "subtitle": "Użyj obecnego klucza tylko dla tego wpisu TOTP. Pozostałe odszyfrowane wpisy będą dostępne do chwili zamknięcia aplikacji."
+      },
+      "changeMasterPassword": {
+        "title": "Zmień obecne hasło główne",
+        "subtitle": "Ustaw wpisane hasło jako nowe hasło główne i wygeneruj z niego klucz szyfrowania.\nWpisy TOTP zabezpieczone innym hasłem trzeba będzie odszyfrować ręcznie."
+      },
+      "doNothing": {
+        "title": "Nie rób nic",
+        "subtitle": "Aby odszyfrować ten wpis TOTP, trzeba będzie ponownie podać hasło."
+      }
+    }
+  },
+  "page": {
+    "title": {
+      "edit": "Edytuj wpis TOTP",
+      "add": "Dodaj kod TOTP"
+    },
+    "label": {
+      "text": "Etykieta",
+      "hint": "me@example.com"
+    },
+    "secret": {
+      "text": "Klucz tajny",
+      "hint": "JBSWY3DPEHPK3PXP"
+    },
+    "issuer": {
+      "text": "Wystawca",
+      "hint": "example.com"
+    },
+    "algorithm": "Algorytm",
+    "digits": "Liczba cyfr",
+    "validity": "Okres ważności (w sekundach)",
+    "advancedOptions": "Zaawansowane opcje",
+    "showQrCode": "Pokaż kod QR",
+    "save": "Zapisz",
+    "uriError": "Nie udało się odczytać tego wpisu TOTP. Sprawdź, czy jest prawidłowy."
+  }
+}

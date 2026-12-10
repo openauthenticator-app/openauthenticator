@@ -283,7 +283,7 @@ TextSpan _richText(String text, TextStyle base, Color accent) {
         text: bold ? match[1] : match[2],
         style: bold
             ? const TextStyle(fontFamily: 'Outfit', fontWeight: FontWeight.bold, fontVariations: [ui.FontVariation('wght', 700)])
-            : TextStyle(fontFamily: 'DM Serif Display', fontStyle: FontStyle.italic, color: accent),
+            : TextStyle(fontFamily: 'DM Serif Display', fontFamilyFallback: const ['packages/forui/Inter'], fontStyle: FontStyle.italic, color: accent),
       ),
     );
     start = match.end;
@@ -325,6 +325,7 @@ void _caption(Canvas canvas, Poster poster, Rect box, {bool titleOnly = false, b
         poster.title,
         TextStyle(
           fontFamily: 'Outfit',
+          fontFamilyFallback: const ['packages/forui/Inter'],
           fontSize: headline * style.titleScale,
           color: style.title,
           fontVariations: [ui.FontVariation('wght', brand ? 500 : 400)],
@@ -338,6 +339,7 @@ void _caption(Canvas canvas, Poster poster, Rect box, {bool titleOnly = false, b
       poster.subtitle,
       TextStyle(
         fontFamily: brand ? 'Outfit' : 'DM Mono',
+        fontFamilyFallback: const ['packages/forui/Inter'],
         fontSize: detail * style.subtitleScale,
         color: brand ? style.title : style.subtitle,
         height: brand ? 1.30 : 1.45,

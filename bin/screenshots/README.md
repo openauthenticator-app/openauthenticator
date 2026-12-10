@@ -7,9 +7,9 @@ run:
 dart run open_authenticator:screenshots
 ```
 
-Open `build/screenshots/index.html` to browse the result. The default campaign produces **162 store
-PNGs** and **78 raw Flutter captures** across English, French, German, Italian, Portuguese and
-Spanish. It runs headlessly with the project's Flutter SDK and fictional accounts. The white key
+Open `build/screenshots/index.html` to browse the result. The default campaign produces **216 store
+PNGs** and **104 raw Flutter captures** across English, French, German, Italian, Portuguese,
+Spanish, Polish and Russian. It runs headlessly with the project's Flutter SDK and fictional accounts. The white key
 artwork and all three poster typefaces are bundled in [assets](assets), alongside the font licenses.
 The PSDs are optional.
 

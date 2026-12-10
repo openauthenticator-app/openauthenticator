@@ -1,0 +1,29 @@
+{
+  "welcome": {
+    "firstParagraph": "Dziękujemy za pobranie $app! To aplikacja z otwartym kodem źródłowym do zarządzania jednorazowymi kodami opartymi na czasie (TOTP).",
+    "secondParagraph": "W kilku kolejnych krokach dostosujesz aplikację do swoich potrzeb.",
+    "thirdParagraph": "Mam nadzieję, że korzystanie z aplikacji sprawi Ci tyle samo przyjemności, ile mnie sprawiło jej tworzenie!"
+  },
+  "logIn": {
+    "title": "Synchronizuj kody TOTP",
+    "firstParagraph": "Wybierz poniżej „Zaloguj się”, aby synchronizować kody TOTP między urządzeniami.",
+    "secondParagraph": "Możesz pominąć ten krok.",
+    "thirdParagraph": "Aby ograniczyć obciążenie serwera, synchronizacją można objąć określoną liczbę wpisów TOTP.",
+    "fourthParagraph": "Możesz w każdej chwili znieść ten limit, wybierając plan wspierający w ustawieniach $app.",
+    "button": {
+      "loggedOut": "Zaloguj się",
+      "loggedIn": "Zalogowano",
+      "confirmEmail": "Potwierdź e-mail"
+    }
+  },
+  "password": {
+    "title": "Zadbaj o bezpieczeństwo swoich danych",
+    "firstParagraph": "Ustaw hasło główne, aby chronić swoje dane.",
+    "secondParagraph": "To hasło służy do szyfrowania danych. Nigdy nie wysyłamy go na żaden serwer.",
+    "thirdParagraph": "Przechowuj hasło w bezpiecznym miejscu. Jeśli je utracisz, nie będziemy mogli go odzyskać."
+  },
+  "button": {
+    "next": "Następny",
+    "finish": "Zakończ"
+  }
+}
