@@ -1,5 +1,12 @@
 # 📰 Open Authenticator changelog
 
+## v2.1.4
+Unreleased.
+
+* **FEAT**: Localized the app and store screenshots into Polish and Russian. ([#14e8d63](https://github.com/openauthenticator-app/openauthenticator/commit/14e8d63))
+* **FIX**: Fell back on a working icon theme when the current one cannot load GTK fallback icons. ([#fa18d9f](https://github.com/openauthenticator-app/openauthenticator/commit/fa18d9f))
+* **CHORE**: Allowed screenshot captions to be overridden per format and updated the Mac App Store tagline. ([#12728f2](https://github.com/openauthenticator-app/openauthenticator/commit/12728f2))
+
 ## v2.1.3
 Released on November 28, 2026.
 
