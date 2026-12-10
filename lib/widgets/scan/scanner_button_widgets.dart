@@ -71,7 +71,7 @@ class ToggleFlashlightButton extends StatelessWidget {
             TorchState.unavailable => ClickableButton.icon(
               variant: .secondary,
               onPress: null,
-              child: const Icon(Icons.flash_off),
+              child: const Icon(FLucideIcons.zapOff),
             ),
           }
         : const SizedBox.shrink(),
