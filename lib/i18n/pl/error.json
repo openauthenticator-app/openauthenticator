@@ -12,7 +12,7 @@
     }
   },
   "validation": {
-    "number": "Należy wprowadzić prawidłowy numer",
+    "number": "Wpisz prawidłową liczbę",
     "empty": "To pole jest wymagane",
     "email": "Nieprawidłowy adres e-mail",
     "secret": "Nieprawidłowy klucz tajny",
@@ -54,7 +54,7 @@
     "invalidToken": "Twój token jest nieprawidłowy. Spróbuj zalogować się ponownie.",
     "invalidVerificationCode": "Twój kod weryfikacyjny jest nieprawidłowy.",
     "invalidAppVersion": "Ta wersja aplikacji nie jest obsługiwana. Zaktualizuj aplikację do najnowszej wersji.",
-    "invalidBackendUrl": "Wprowadzono nieprawidłowy backend URL.",
+    "invalidBackendUrl": "Nieprawidłowy adres serwera.",
     "providerUserAlreadyExists": "Ta metoda logowania jest już powiązana z innym kontem. Nie można jej dodać do Twojego konta."
   },
   "scan": {

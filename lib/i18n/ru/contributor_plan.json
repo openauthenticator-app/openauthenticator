@@ -31,7 +31,7 @@
       "subscribed": "Подписка активна",
       "privacyPolicy": "Политика конфиденциальности",
       "termsOfService": "Условия использования",
-      "restorePurchases": "Восстановление покупок"
+      "restorePurchases": "Восстановить покупки"
     },
     "restorePurchasesSuccess": "Покупки восстановлены."
   }

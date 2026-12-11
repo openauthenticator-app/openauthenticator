@@ -3,7 +3,7 @@
   "openDownloads": "Открыть загрузки",
   "refreshUserInfo": "Обновить информацию о пользователе",
   "disableTotpSync": "Сначала отключите синхронизацию кодов TOTP.",
-  "urlCopiedToClipboard": "URL скопировано в буфер обмена!",
+  "urlCopiedToClipboard": "Ссылка скопирована в буфер обмена!",
   "waitingDialogDefaultMessage": "Пожалуйста, подождите...",
   "masterPasswordDialog": {
     "title": "Мастер-пароль",
@@ -12,12 +12,12 @@
   "backupCheckbox": {
     "checkbox": "Создать резервную копию",
     "input": {
-      "text": "Резервный пароль",
-      "hint": "Введите резервный пароль"
+      "text": "Пароль резервной копии",
+      "hint": "Введите пароль резервной копии"
     }
   },
   "toast": {
-    "success": "Успех",
+    "success": "Готово",
     "error": "Ошибка"
   }
 }

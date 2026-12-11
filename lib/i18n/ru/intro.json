@@ -13,7 +13,7 @@
     "button": {
       "loggedOut": "Войти",
       "loggedIn": "Вход выполнен",
-      "confirmEmail": "Подтвердите адрес электронной почты"
+      "confirmEmail": "Подтвердить почту"
     }
   },
   "password": {

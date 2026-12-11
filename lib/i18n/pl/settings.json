@@ -1,7 +1,7 @@
 {
   "title": "Ustawienia",
   "application": {
-    "title": "Zastosowanie",
+    "title": "Aplikacja",
     "contributorPlan": {
       "title": "Plan wspierający",
       "subtitle": {
@@ -42,9 +42,9 @@
             "dark": "Ciemny"
           },
           "description(map)": {
-            "system": "Postępuj zgodnie z motywem systemu.",
-            "light": "Użyj jasnego motywu.",
-            "dark": "Użyj ciemnego motywu."
+            "system": "Zgodnie z ustawieniami systemu.",
+            "light": "Zawsze jasny wygląd.",
+            "dark": "Zawsze ciemny wygląd."
           }
         }
       }
@@ -109,7 +109,7 @@
       "title": "Utwórz kopię teraz",
       "subtitle": "Utwórz kopię zapasową swoich wpisów TOTP.",
       "passwordDialog": {
-        "title": "Hasło zapasowe",
+        "title": "Hasło kopii zapasowej",
         "message": "Ustaw hasło do kopii zapasowej."
       }
     },
@@ -122,7 +122,7 @@
       },
       "backupsDialogTitle": "Zarządzaj kopiami zapasowymi",
       "restoreBackupPasswordDialog": {
-        "title": "Hasło zapasowe",
+        "title": "Hasło kopii zapasowej",
         "message": "Wpisz hasło do kopii zapasowej."
       },
       "deleteBackupConfirmationDialog": {
@@ -145,7 +145,7 @@
     }
   },
   "about": {
-    "title": "O",
+    "title": "O aplikacji",
     "translate": {
       "title": "Pomóż przetłumaczyć aplikację",
       "subtitle": "Otwórz stronę tłumaczeń $appName. Jeśli znasz inny język, możesz pomóc udostępnić aplikację kolejnym osobom."

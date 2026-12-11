@@ -3,7 +3,7 @@
   "openDownloads": "Otwórz pliki do pobrania",
   "refreshUserInfo": "Odśwież informacje o użytkowniku",
   "disableTotpSync": "Najpierw wyłącz synchronizację kodów TOTP.",
-  "urlCopiedToClipboard": "URL skopiowane do schowka !",
+  "urlCopiedToClipboard": "Skopiowano adres URL do schowka!",
   "waitingDialogDefaultMessage": "Proszę czekać...",
   "masterPasswordDialog": {
     "title": "Hasło główne",
@@ -12,8 +12,8 @@
   "backupCheckbox": {
     "checkbox": "Utwórz kopię zapasową",
     "input": {
-      "text": "Hasło zapasowe",
-      "hint": "Wprowadź hasło zapasowe"
+      "text": "Hasło kopii zapasowej",
+      "hint": "Wpisz hasło kopii zapasowej"
     }
   },
   "toast": {
