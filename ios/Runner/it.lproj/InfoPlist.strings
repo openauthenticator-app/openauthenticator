@@ -1,0 +1,4 @@
+"NSAppleMusicUsageDescription" = "Consenti l’accesso alla libreria multimediale per scegliere un backup.";
+"NSCameraUsageDescription" = "Consenti l’accesso alla fotocamera per scansionare un codice QR.";
+"NSMicrophoneUsageDescription" = "Consenti l’accesso al microfono durante la scansione di un codice QR.";
+"NSPhotoLibraryUsageDescription" = "Consenti l’accesso alle foto per scegliere un backup.";

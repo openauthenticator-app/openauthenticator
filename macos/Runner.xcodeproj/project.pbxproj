@@ -75,6 +75,10 @@
 		CF227E17C19B44EB9B13F4A3 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/MainMenu.strings; sourceTree = "<group>"; };
 		A4B13F0EEF9C910A9DF84033 /* pl */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = pl; path = pl.lproj/MainMenu.strings; sourceTree = "<group>"; };
 		83D88094A77255C4272EA945 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = ru.lproj/MainMenu.strings; sourceTree = "<group>"; };
+		DFA5F34A8BE15E9B77E5D78C /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/MainMenu.strings; sourceTree = "<group>"; };
+		AF389DA90DC61DA742C718AD /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = de.lproj/MainMenu.strings; sourceTree = "<group>"; };
+		386554BE183D2E9D7AE4E299 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = it.lproj/MainMenu.strings; sourceTree = "<group>"; };
+		A166E8BA33D062E7C4BCD5B9 /* pt-PT */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-PT"; path = "pt-PT.lproj/MainMenu.strings"; sourceTree = "<group>"; };
 		33CC10F72044A3C60003C045 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Runner/Info.plist; sourceTree = "<group>"; };
 		33CC11122044BFA00003C045 /* MainFlutterWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainFlutterWindow.swift; sourceTree = "<group>"; };
 		33CEB47222A05771004F2AC0 /* Flutter-Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "Flutter-Debug.xcconfig"; sourceTree = "<group>"; };
@@ -408,6 +412,10 @@
 				CF227E17C19B44EB9B13F4A3 /* es */,
 				A4B13F0EEF9C910A9DF84033 /* pl */,
 				83D88094A77255C4272EA945 /* ru */,
+				DFA5F34A8BE15E9B77E5D78C /* fr */,
+				AF389DA90DC61DA742C718AD /* de */,
+				386554BE183D2E9D7AE4E299 /* it */,
+				A166E8BA33D062E7C4BCD5B9 /* pt-PT */,
 			);
 			name = MainMenu.xib;
 			path = Runner;

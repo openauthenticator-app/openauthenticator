@@ -1,0 +1,4 @@
+"NSAppleMusicUsageDescription" = "Permita o acesso à biblioteca multimédia para escolher uma cópia de segurança.";
+"NSCameraUsageDescription" = "Permita o acesso à câmara para ler um código QR.";
+"NSMicrophoneUsageDescription" = "Permita o acesso ao microfone durante a leitura de um código QR.";
+"NSPhotoLibraryUsageDescription" = "Permita o acesso às fotografias para escolher uma cópia de segurança.";

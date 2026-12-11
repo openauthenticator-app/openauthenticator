@@ -1,0 +1,4 @@
+"NSAppleMusicUsageDescription" = "Autorisez l’accès à votre médiathèque pour y choisir une sauvegarde.";
+"NSCameraUsageDescription" = "Autorisez l’accès à l’appareil photo pour scanner un QR code.";
+"NSMicrophoneUsageDescription" = "Autorisez l’accès au micro pendant le scan d’un QR code.";
+"NSPhotoLibraryUsageDescription" = "Autorisez l’accès à vos photos pour y choisir une sauvegarde.";

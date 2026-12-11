@@ -1,0 +1,4 @@
+"NSAppleMusicUsageDescription" = "Erlauben Sie den Zugriff auf Ihre Mediathek, um dort ein Backup auszuwählen.";
+"NSCameraUsageDescription" = "Erlauben Sie den Zugriff auf die Kamera, um einen QR-Code zu scannen.";
+"NSMicrophoneUsageDescription" = "Erlauben Sie den Zugriff auf das Mikrofon beim Scannen eines QR-Codes.";
+"NSPhotoLibraryUsageDescription" = "Erlauben Sie den Zugriff auf Ihre Fotos, um dort ein Backup auszuwählen.";
