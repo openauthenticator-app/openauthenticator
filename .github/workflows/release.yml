@@ -40,6 +40,10 @@ jobs:
           ref: ${{ github.sha }}
           persist-credentials: false
 
+      - name: Install unzip for the Flutter SDK
+        if: runner.os == 'Windows'
+        run: choco install unzip --yes --no-progress
+
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
