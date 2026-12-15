@@ -51,6 +51,7 @@ Open Authenticator currently targets Android, iOS, Windows, macOS and Linux.
 - QR code scanning and `otpauth://` link handling.
 - Optional synchronization across devices with self-hostable backend support.
 - Backup management and recovery flows.
+- Import from Proton Authenticator json exports.
 - Local authentication support on compatible devices.
 - Multi-language support, with [community translations](https://openauthenticator.app/translate/).
 

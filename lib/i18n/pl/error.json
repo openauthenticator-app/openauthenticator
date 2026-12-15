@@ -32,6 +32,9 @@
     "invalidContent": "Nieprawidłowa zawartość kopii zapasowej.",
     "crypto": "Wystąpił błąd kryptograficzny."
   },
+  "protonAuthenticatorImport": {
+    "invalidFile": "Ten plik nie jest prawidłowym eksportem Proton Authenticator. Wyeksportuj kody bez hasła i spróbuj ponownie."
+  },
   "secureStorage": {
     "writeFailed": "Nie udało się zapisać danych w bezpiecznym magazynie urządzenia ($message). Sprawdź, czy magazyn jest dostępny i odblokowany, i spróbuj ponownie."
   },

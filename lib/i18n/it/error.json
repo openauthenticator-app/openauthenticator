@@ -32,6 +32,9 @@
     "invalidContent": "Contenuto non valido.",
     "crypto": "Si è verificato un errore di crittografia."
   },
+  "protonAuthenticatorImport": {
+    "invalidFile": "Questo file non è un'esportazione valida di Proton Authenticator. Esporta i tuoi codici senza password, poi riprova."
+  },
   "secureStorage": {
     "writeFailed": "L'archivio sicuro del tuo dispositivo non è riuscito a salvare i tuoi dati ($message). Assicurati che sia disponibile e sbloccato, quindi riprova."
   },

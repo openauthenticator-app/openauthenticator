@@ -32,6 +32,9 @@
     "invalidContent": "Ungültiges Backup-Inhalt.",
     "crypto": "Ein kryptographisches Fehler ist aufgetreten."
   },
+  "protonAuthenticatorImport": {
+    "invalidFile": "Diese Datei ist kein gültiger Proton Authenticator-Export. Bitte exportieren Sie Ihre Codes ohne Passwort und versuchen Sie es erneut."
+  },
   "secureStorage": {
     "writeFailed": "Der sichere Speicher Ihres Geräts konnte Ihre Daten nicht speichern ($message). Bitte stellen Sie sicher, dass er verfügbar und entsperrt ist, und versuchen Sie es erneut."
   },

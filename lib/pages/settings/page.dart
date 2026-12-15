@@ -17,6 +17,7 @@ import 'package:open_authenticator/pages/settings/entries/display_copy_button.da
 import 'package:open_authenticator/pages/settings/entries/display_search_button.dart';
 import 'package:open_authenticator/pages/settings/entries/enable_local_auth.dart';
 import 'package:open_authenticator/pages/settings/entries/github.dart';
+import 'package:open_authenticator/pages/settings/entries/import_proton_authenticator.dart';
 import 'package:open_authenticator/pages/settings/entries/link_input.dart';
 import 'package:open_authenticator/pages/settings/entries/link_provider.dart';
 import 'package:open_authenticator/pages/settings/entries/locale.dart';
@@ -100,6 +101,7 @@ class SettingsPage extends ConsumerWidget {
           children: const [
             BackupNowSettingsEntryWidget(),
             ManageBackupSettingsEntryWidget(),
+            ImportProtonAuthenticatorSettingsEntryWidget(),
           ],
         ),
       ),
