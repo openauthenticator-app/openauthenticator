@@ -142,6 +142,18 @@
         "export": "Экспорт",
         "delete": "Удалить"
       }
+    },
+    "importProtonAuthenticator": {
+      "title": "Импортировать из Proton Authenticator",
+      "subtitle": "Добавьте записи TOTP из экспорта Proton Authenticator к уже имеющимся.",
+      "pickerDialogTitle": "Выберите файл экспорта Proton Authenticator",
+      "result": {
+        "imported": "Импортировано записей TOTP: $count.",
+        "duplicates": "Пропущено дубликатов: $count.",
+        "unsupported": "Пропущено неподдерживаемых записей: $count.",
+        "notes": "Заметок не импортировано: $count.",
+        "deleteFile": "Экспортированный файл не зашифрован: не забудьте удалить его."
+      }
     }
   },
   "about": {

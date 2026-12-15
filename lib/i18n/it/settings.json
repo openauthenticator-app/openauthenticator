@@ -142,6 +142,18 @@
         "export": "Esporta",
         "delete": "Elimina"
       }
+    },
+    "importProtonAuthenticator": {
+      "title": "Importa da Proton Authenticator",
+      "subtitle": "Aggiungi i TOTP di un'esportazione di Proton Authenticator a quelli esistenti.",
+      "pickerDialogTitle": "Scegli un'esportazione di Proton Authenticator",
+      "result": {
+        "imported": "TOTP importati: $count.",
+        "duplicates": "Duplicati ignorati: $count.",
+        "unsupported": "Voci non supportate ignorate: $count.",
+        "notes": "Note non importate: $count.",
+        "deleteFile": "Il file esportato non è crittografato: ricordati di eliminarlo."
+      }
     }
   },
   "about": {
